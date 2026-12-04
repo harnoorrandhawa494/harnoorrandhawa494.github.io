@@ -1,67 +1,394 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name | Actuarial Portfolio</title>
-  <style>
-    * { box-sizing: border-box; }
-    body { margin:0; font:16px/1.6 system-ui,sans-serif;
-       color:#203247; background:#f3f6f9; }
-    header { background:#142b45; color:white; padding:48px 20px;
-       text-align:center; }
-    main { max-width:900px; margin:auto; padding:20px; }
-    section { background:white; padding:24px; margin:18px 0;
-       border-radius:12px; }
-    h1,h2 { line-height:1.2; }
-    a { color:#00747a; overflow-wrap:anywhere; }
-    header a { color:#d3f6f5; }
-    .photo { width:120px; height:120px; object-fit:cover;
-       border-radius:50%; }
-    footer { text-align:center; padding:24px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harnoor Randhawa | Data Analytics Portfolio</title>
+<meta name="description" content="Harnoor Randhawa's professional portfolio showcasing data analytics, statistical analysis and projects.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #263449;
+  line-height: 1.7;
+}
+
+header {
+  background: #142b45;
+  color: white;
+  padding: 20px 8%;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #142b45, #087d82);
+  color: white;
+  padding: 100px 8%;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 58px);
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.hero p {
+  max-width: 650px;
+  color: #e0eeee;
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.tag {
+  color: #b9eeee;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: #142b45;
+  padding: 12px 23px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 8px 8px 0 0;
+}
+
+.btn-outline {
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 65px 22px;
+}
+
+.section-title {
+  font-size: 29px;
+  color: #142b45;
+  margin-bottom: 12px;
+}
+
+.section-intro {
+  color: #68788b;
+  margin-bottom: 28px;
+}
+
+.about-box,
+.project-card,
+.skill-card,
+.info-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(20,43,69,0.05);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.project-card {
+  border-top: 4px solid #087d82;
+}
+
+.project-card h3,
+.skill-card h3 {
+  color: #142b45;
+  margin-bottom: 12px;
+}
+
+.project-card p,
+.skill-card p {
+  color: #68788b;
+  font-size: 15px;
+}
+
+.project-link {
+  display: inline-block;
+  color: #087d82;
+  font-weight: bold;
+  margin-top: 15px;
+  text-decoration: none;
+}
+
+.skill-icon {
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.timeline {
+  border-left: 3px solid #087d82;
+  padding-left: 22px;
+}
+
+.timeline-item {
+  margin-bottom: 25px;
+}
+
+.timeline-item h3 {
+  color: #142b45;
+}
+
+.contact {
+  background: #142b45;
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.contact h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.contact p {
+  color: #d3e2ef;
+  margin-bottom: 20px;
+}
+
+footer {
+  background: #0e2035;
+  color: #c4d1de;
+  text-align: center;
+  padding: 22px;
+  font-size: 13px;
+}
+
+@media(max-width: 650px) {
+  .nav {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    text-align: center;
+  }
+
+  .nav-links a {
+    display: inline-block;
+    margin: 6px;
+  }
+
+  .hero {
+    padding: 70px 7%;
+  }
+
+  .container {
+    padding: 45px 18px;
+  }
+}
+</style>
 </head>
+
 <body>
+
 <header>
-  <!-- Optional: upload profile.jpg and uncomment the next line. -->
-  <!-- <img class="photo" src="profile.jpg" alt="Your Name"> -->
-  <h1>Your Name</h1>
-  <p>Actuarial Science Student | Risk &amp; Data Analytics</p>
-  <a href="#projects">Explore my projects</a>
+  <nav class="nav">
+    <div class="logo">HR.</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
 </header>
+
+<section class="hero">
+  <div class="tag">Data Analytics | Professional Portfolio</div>
+
+  <h1>Hi, I'm Harnoor Randhawa.</h1>
+
+  <p>
+    Welcome to my professional portfolio.
+    I am interested in data analytics, statistical
+    analysis, data visualisation and turning
+    information into meaningful insights.
+  </p>
+
+  <a href="#projects" class="btn">Explore My Projects</a>
+  <a href="#contact" class="btn btn-outline">Get In Touch</a>
+</section>
+
 <main>
-  <section>
-    <h2>About me</h2>
-    <p>I am an actuarial science student interested in insurance,
-        statistics and practical risk modelling.</p>
-  </section>
-  <section>
-    <h2>Education and examinations</h2>
-    <p>Degree | University | Expected graduation year</p>
-    <p>Actuarial examinations passed: Add verified results here.</p>
-  </section>
-  <section>
-    <h2>Technical skills</h2>
-    <p>R, Python, Excel, SQL, Power BI (edit to match your skills).</p>
-  </section>
-  <section id="projects">
-    <h2>Selected projects</h2>
-    <h3>Insurance claims analysis</h3>
-    <p>Describe your data, method, findings and contribution.</p>
-    <a href="https://github.com/YOURUSERNAME/YOUR-REPOSITORY">
-      View project repository</a>
-  </section>
-  <section>
-    <h2>Certifications and research</h2>
-    <p>Add relevant courses, papers or presentations.</p>
-  </section>
-  <section>
-    <h2>CV and contact</h2>
-    <p><a href="cv.pdf">Download my CV (PDF)</a></p>
-    <p><a href="https://github.com/YOURUSERNAME">GitHub</a> |
-        <a href="https://www.linkedin.com/in/YOURPROFILE/">LinkedIn</a></p>
-  </section>
+
+<section class="container" id="about">
+  <h2 class="section-title">About Me</h2>
+  <p class="section-intro">A little introduction.</p>
+
+  <div class="about-box">
+    <p>
+      I am developing my professional skills in
+      data analytics and analytical problem-solving.
+      My interests include working with datasets,
+      identifying patterns, performing statistical
+      analysis and presenting findings through
+      clear reports and visualisations.
+    </p>
+    <br>
+    <p>
+      This portfolio showcases my academic work,
+      analytical projects, technical capabilities
+      and professional development.
+    </p>
+  </div>
+</section>
+
+<section class="container" id="education">
+  <h2 class="section-title">Education</h2>
+  <p class="section-intro">Academic background and qualifications.</p>
+
+  <div class="info-card">
+    <h3>Education and Qualifications</h3>
+    <p>Add your qualification, institution and completion year here.</p>
+  </div>
+</section>
+
+<section class="container" id="skills">
+  <h2 class="section-title">Technical Skills</h2>
+  <p class="section-intro">Tools and capabilities used in analytical work.</p>
+
+  <div class="grid">
+
+    <div class="skill-card">
+      <div class="skill-icon">📊</div>
+      <h3>Microsoft Excel</h3>
+      <p>Data organisation, formulas and analytical reporting.</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon">🐍</div>
+      <h3>Python</h3>
+      <p>Data processing, analysis and programming.</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon">📈</div>
+      <h3>Statistical Analysis</h3>
+      <p>Statistical methods, correlation and data interpretation.</p>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon">📉</div>
+      <h3>Data Visualisation</h3>
+      <p>Charts, graphs and presentation of analytical findings.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="container" id="projects">
+  <h2 class="section-title">Featured Projects</h2>
+  <p class="section-intro">A selection of analytical projects.</p>
+
+  <div class="grid">
+
+    <div class="project-card">
+      <h3>01. Insurance Claims Analysis</h3>
+      <p>
+        An analytical project exploring insurance
+        claim information through data processing,
+        statistical analysis, correlation and visualisation.
+      </p>
+      <span class="project-link">Project details coming soon</span>
+    </div>
+
+    <div class="project-card">
+      <h3>02. Statistical Data Analysis</h3>
+      <p>
+        Practical exploration of datasets using
+        statistical techniques, descriptive measures
+        and data interpretation.
+      </p>
+      <span class="project-link">Project details coming soon</span>
+    </div>
+
+    <div class="project-card">
+      <h3>03. Data Visualisation</h3>
+      <p>
+        Presenting complex information through
+        meaningful charts, graphs and structured
+        analytical reports.
+      </p>
+      <span class="project-link">Project details coming soon</span>
+    </div>
+
+  </div>
+</section>
+
+<section class="container" id="experience">
+  <h2 class="section-title">Professional Development</h2>
+  <p class="section-intro">Courses, certifications and professional learning.</p>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <h3>Certifications and Training</h3>
+      <p>Add your completed courses and certifications here.</p>
+    </div>
+
+    <div class="timeline-item">
+      <h3>Research and Academic Work</h3>
+      <p>Add relevant academic reports and research here.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Let's Connect</h2>
+  <p>
+    Thank you for visiting my professional portfolio.
+    Feel free to connect with me.
+  </p>
+
+  <a href="cv.pdf" class="btn">Download My CV</a>
+
+  <a href="https://github.com/harnoorrandhawa494"
+     class="btn btn-outline">GitHub Profile</a>
+</section>
+
 </main>
-<footer>Harnoor Randhawa| Professional portfolio</footer>
+
+<footer>
+  <p>© 2026 Harnoor Randhawa | Professional Portfolio</p>
+</footer>
+
 </body>
 </html>
